@@ -1,0 +1,22 @@
+# Dependencies (re-created by "npm install")
+node_modules/
+
+# Secrets: NEVER upload these to GitHub
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+
+# Local test databases or backups
+*.sqlite
+*.db
+*.sql.bak
